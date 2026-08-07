@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plushventure</title>
+  <meta name="description" content="Playful adventures, cozy ideas, and product news from Plushventure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fef6ef;
+      --panel:#fff9f3;
+      --ink:#21462b;
+      --muted:#5b6f61;
+      --accent:#7cd47f;
+      --accent-2:#f5b7cf;
+      --accent-3:#ffd868;
+      --line:#21462b;
+      --shadow:0 18px 50px rgba(33,70,43,.12);
+      --radius:28px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(circle at top,#fffaf5 0,#fdf3ea 50%,#f8eee6 100%);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+    .page{max-width:1180px;margin:0 auto;padding:24px 20px 56px}
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:28px;font-family:"Baloo 2", cursive;color:var(--ink)}
+    .brand-badge{width:50px;height:50px;border:3px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#ffef93,#ffd868);display:grid;place-items:center;box-shadow:var(--shadow);font-size:24px}
+    .toplinks{display:flex;gap:14px;flex-wrap:wrap}
+    .toplinks a{padding:10px 16px;border:2px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+    .panel{background:var(--panel);border:3px solid var(--line);border-radius:40px;padding:32px;box-shadow:var(--shadow)}
+    .eyebrow{display:inline-block;padding:8px 14px;border:2px solid var(--line);border-radius:999px;background:#fff;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+    h1{font-family:"Baloo 2",cursive;font-size:clamp(44px,8vw,88px);line-height:.92;margin:18px 0 12px}
+    .lead{font-size:18px;line-height:1.65;color:var(--muted);max-width:600px;margin:0 0 26px}
+    .button-row{display:flex;gap:22px;flex-wrap:wrap;align-items:center;margin-top:26px}
+    .circle-btn{width:126px;height:126px;border-radius:999px;border:3px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;text-decoration:none;font-family:"Baloo 2",cursive;font-size:25px;line-height:1.05;font-weight:800;color:var(--ink);box-shadow:var(--shadow);transition:transform .18s ease, box-shadow .18s ease}
+    .circle-btn:hover{transform:translateY(-2px) scale(1.02)}
+    .c1{background:var(--accent)} .c2{background:var(--accent-2)}
+    .subnote{margin-top:14px;color:var(--muted);font-size:14px}
+    .art-wrap{display:flex;justify-content:center}
+    .art-card{background:#fff;border:3px solid var(--line);border-radius:38px;padding:16px;box-shadow:var(--shadow);width:min(480px,100%)}
+    .art-card svg{width:100%;height:auto;display:block}
+    .section{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .tile{background:#fff;border:3px solid var(--line);border-radius:28px;padding:20px;box-shadow:var(--shadow)}
+    .tile h3{font-family:"Baloo 2",cursive;font-size:30px;margin:0 0 8px}
+    .tile p{margin:0;color:var(--muted);line-height:1.6}
+    footer{margin-top:30px;text-align:center;color:var(--muted);font-size:14px}
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr}
+      .section{grid-template-columns:1fr}
+      .panel{padding:24px}
+      .circle-btn{width:110px;height:110px;font-size:22px}
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topbar">
+      <div class="brand"><div class="brand-badge">🧸</div> Plushventure</div>
+      <nav class="toplinks">
+        <a href="#news">News</a>
+        <a href="#films">Film Info</a>
+      </nav>
+    </div>
+
+    <section class="hero">
+      <div class="panel">
+        <span class="eyebrow">Welcome to Plushventure website!</span>
+        <h1>Soft ideas,<br/>big adventures.</h1>
+        <p class="lead">A playful English landing page inspired by the sketch: simple, friendly, and focused on updates, product news, and film information.</p>
+
+        <div class="button-row">
+          <a class="circle-btn c1" href="#news">News</a>
+          <a class="circle-btn c2" href="#films">Film<br/>Info</a>
+        </div>
+
+        <p class="subnote">Designed as a light static page ready for GitHub Pages.</p>
+      </div>
+
+      <div class="art-wrap">
+        <div class="art-card">
+          <svg viewBox="0 0 520 620" xmlns="http://www.w3.org/2000/svg" aria-label="Plushventure mascot illustration">
+            <rect x="18" y="18" width="484" height="584" rx="38" fill="#fff9f3" stroke="#21462b" stroke-width="6"/>
+            <circle cx="260" cy="180" r="104" fill="#ffe69c" stroke="#21462b" stroke-width="6"/>
+            <circle cx="185" cy="94" r="42" fill="#ffe69c" stroke="#21462b" stroke-width="6"/>
+            <circle cx="335" cy="94" r="42" fill="#ffe69c" stroke="#21462b" stroke-width="6"/>
+            <circle cx="220" cy="170" r="12" fill="#21462b"/>
+            <circle cx="300" cy="170" r="12" fill="#21462b"/>
+            <ellipse cx="260" cy="208" rx="22" ry="16" fill="#f2b48b" stroke="#21462b" stroke-width="5"/>
+            <path d="M226 240c16 18 52 18 68 0" fill="none" stroke="#21462b" stroke-width="6" stroke-linecap="round"/>
+            <path d="M145 330c0-58 51-104 115-104s115 46 115 104v114H145V330Z" fill="#7cd47f" stroke="#21462b" stroke-width="6"/>
+            <path d="M181 310c18 18 36 27 79 27s67-10 98-30" fill="none" stroke="#21462b" stroke-width="6" stroke-linecap="round"/>
+            <rect x="183" y="360" width="156" height="60" rx="18" fill="#fff" stroke="#21462b" stroke-width="5"/>
+            <text x="261" y="398" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="34" font-weight="800" fill="#21462b">Hi!</text>
+            <path d="M188 482c-34 15-58 39-74 77" fill="none" stroke="#21462b" stroke-width="6" stroke-linecap="round"/>
+            <path d="M332 482c34 15 58 39 74 77" fill="none" stroke="#21462b" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="108" cy="564" r="17" fill="#ffd868" stroke="#21462b" stroke-width="5"/>
+            <circle cx="412" cy="564" r="17" fill="#ffd868" stroke="#21462b" stroke-width="5"/>
+            <path d="M68 70c20-20 49-25 74-9" fill="none" stroke="#f5b7cf" stroke-width="10" stroke-linecap="round"/>
+            <path d="M380 62c25-15 54-10 74 10" fill="none" stroke="#7cd47f" stroke-width="10" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <article id="news" class="tile">
+        <h3>News</h3>
+        <p>Highlight product releases, brand updates, launches, or quick announcements in a clean and approachable block.</p>
+      </article>
+      <article id="films" class="tile">
+        <h3>Film Info</h3>
+        <p>Use this section for film details, protective layer info, specifications, or key benefits in simple English.</p>
+      </article>
+      <article class="tile">
+        <h3>Friendly Design</h3>
+        <p>The mascot-led visual keeps the page playful while the rounded buttons and soft colors match the original sketch direction.</p>
+      </article>
+    </section>
+
+    <footer>
+      Plushventure — static landing page prepared for GitHub Pages.
+    </footer>
+  </main>
+</body>
+</html>
